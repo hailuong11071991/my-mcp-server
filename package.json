@@ -1,0 +1,13 @@
+{
+  "name": "btc-price-tracker-gateio",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "node-fetch": "^2.6.9"
+  }
+}
